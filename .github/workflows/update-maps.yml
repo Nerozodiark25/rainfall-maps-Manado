@@ -4,7 +4,7 @@ permissions:
 
 on:
   schedule:
-    - cron: '11 01,04,16 * * *'      # current schedule (every 6 hours) could be changed to 12 hours if server is bad
+    - cron: '11 04,16 * * *'      # current schedule (every 12 hours) could be changed to 6 hours if server is not so bad
       timezone: 'Asia/Singapore'
   workflow_dispatch:
 
